@@ -1,0 +1,7 @@
+just another file replace in feature-2 branch
+tihs file modify locally
+this line was added in feature 2 brach
+
+another modification in featture b2 brac
+
+anoothher change in feature-2
